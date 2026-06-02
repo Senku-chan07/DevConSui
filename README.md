@@ -351,12 +351,12 @@ Run the command below in the **VS Code terminal**. **Replace all the placeholder
 sui client call `
   --function create_portfolio `
   --module portfolio `
-  --package <YOUR_PACKAGE_ID> `
+  --package 0x7f1bea6a4250e44a126fbd481f2d33d31d4ee8e6d76e14378653686f70bd8384 `
   --args `
-  "YOUR FULL NAME" `
-  "Your Course" `
-  "Your School" `
-  "Write a short description about yourself." `
+  "Emmanuel P. Hic" `
+  "BSIT" `
+  "PUP San Pedro" `
+  "Akin ka na lang." `
   "https://www.linkedin.com/in/your-profile/" `
   "https://github.com/your-username" `
   "Skill 1,Skill 2,Skill 3,Skill 4,Skill 5"
